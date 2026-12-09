@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f4f1e9" />
+    <title>SL-CodeAlpha — Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="topbar">
+        <a class="brand" href="#"
+          ><b>SL-CODEALPHA<span>.</span></b
+          ><small>FRONTEND INTERNSHIP / TASK 02</small></a
+        >
+        <div class="tag"><i></i> CALCULATOR ONLINE</div>
+      </header>
+      <section class="intro">
+        <p class="eyebrow">TASK 02 / INTERACTIVE TOOL</p>
+        <h1>Make the<br />numbers <span>work.</span></h1>
+        <p>
+          A simple, sharp calculator for everyday arithmetic. Type it, tap it,
+          solve it.
+        </p>
+      </section>
+      <section class="layout">
+        <div class="calculator">
+          <div class="calc-top">
+            <span>SL / CALC-001</span><span>● LIVE</span>
+          </div>
+          <div class="display" aria-live="polite">
+            <small>YOUR EXPRESSION</small>
+            <div id="expression" class="expression">0</div>
+            <div class="result-row">
+              <small>RESULT</small><output id="result">0</output>
+            </div>
+          </div>
+          <div class="keypad" id="keypad">
+            <button class="utility" data-action="clear">AC</button
+            ><button class="utility" data-action="delete">DEL</button
+            ><button class="utility" data-value="(">(</button
+            ><button class="operator" data-value="÷">÷</button>
+            <button data-value="7">7</button><button data-value="8">8</button
+            ><button data-value="9">9</button
+            ><button class="operator" data-value="×">×</button>
+            <button data-value="4">4</button><button data-value="5">5</button
+            ><button data-value="6">6</button
+            ><button class="operator" data-value="−">−</button>
+            <button data-value="1">1</button><button data-value="2">2</button
+            ><button data-value="3">3</button
+            ><button class="operator" data-value="+">+</button>
+            <button class="utility" data-action="sign">+/−</button
+            ><button data-value="0">0</button><button data-value=".">.</button
+            ><button class="equals" data-action="equals">=</button>
+          </div>
+          <div class="calc-footer">
+            <span>BUILT WITH HTML / CSS / JS</span
+            ><span>PRECISION MODE <b>ON</b></span>
+          </div>
+        </div>
+        <aside class="side-note">
+          <small>01 — 04</small>
+          <h2>Clear thinking.<br /><span>Clean results.</span></h2>
+          <p>
+            Perform quick calculations with the four basic arithmetic
+            operations.
+          </p>
+          <div class="keyboard">
+            <b>KEYBOARD SHORTCUTS</b>
+            <p>
+              <kbd>0–9</kbd> Numbers &nbsp; <kbd>+</kbd> <kbd>−</kbd>
+              <kbd>*</kbd> <kbd>/</kbd> Operations
+            </p>
+            <p><kbd>Enter</kbd> Calculate &nbsp; <kbd>Backspace</kbd> Delete</p>
+            <p><kbd>Esc</kbd> Clear</p>
+          </div>
+          <div class="stamp">SOLVE<br />IT<span>.</span></div>
+        </aside>
+      </section>
+      <footer>
+        <b>SL-CODEALPHA<span>.</span></b
+        ><small>INTERNSHIP TASK 02 / BASIC CALCULATOR</small
+        ><small>© 2026</small>
+      </footer>
+    </main>
+  </body>
+</html>
